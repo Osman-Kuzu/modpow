@@ -35,3 +35,16 @@ The known case is `2^10 mod 1000 == 24`. The other case is checked against `pow(
 No Montgomery form. The timing note above is the whole warning. Standard library only.
 
 MIT.
+## Arguments
+
+```
+python modpow.py 2 10 1000
+```
+
+```
+24
+```
+
+No arguments still prints both examples above.
+
+This reduction is not constant-time. Do not use it on a secret exponent.

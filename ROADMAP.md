@@ -9,7 +9,7 @@ Prepared before the code. v1 boxes are checked only after the tests pass.
 
 ## Later
 - [ ] Montgomery multiplication
-- [ ] A timing note that this is not a side-channel-safe crypto primitive
+- [x] A timing note that this is not a side-channel-safe crypto primitive
 
 ## Not in this repository
 - No model weights
